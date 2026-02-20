@@ -204,10 +204,3 @@ Run packaged build:
 docker-compose down
 ```
 
-## Video Demo Checklist (for submission)
-
-- Elasticsearch running (`docker-compose up -d`)
-- Spring Boot app startup
-- Sample data indexing log
-- `/api/search` with filters, sorting, pagination
-- `/api/search/suggest` + typo tolerant search
